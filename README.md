@@ -9,7 +9,9 @@
 >
 > ## Fin de maintenance de cette intégration :
 >
-> N’ayant désormais plus de compte Veolia actif, je ne suis plus en mesure d’assurer le support, les corrections de bugs ni l’évolution de ce projet. **Cette intégration est donc officiellement abandonnée.**
+> N’ayant désormais plus de compte Veolia actif, je ne suis plus en mesure d’assurer le support, les corrections de bugs ni l’évolution de ce projet.
+>
+> **Cette intégration est donc officiellement archivée.**
 >
 > Je vous invite à migrer dès maintenant vers **[homeassistant_veolia](https://github.com/foXaCe/homeassistant_veolia)**, un fork de mon projet qui est activement repris et maintenu par @foxace, merci à lui.
 >
