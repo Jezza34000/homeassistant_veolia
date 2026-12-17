@@ -3,30 +3,23 @@
 [![GitHub Release][releases-shield]][releases]
 [![HACS Default](https://img.shields.io/badge/HACS-Default-blue.svg?style=for-the-badge)](https://hacs.xyz/docs/faq/custom_repositories)
 
-> [!IMPORTANT]
->
-> ## Message important concernant l’avenir de cette intégration :
->
-> Ayant récemment déménagé dans une zone non couverte par Veolia, je n’ai désormais plus accès à un compte Veolia actif.
->
-> Cela rend difficile le maintien, les tests et l’évolution du projet dans de bonnes conditions.
-> Je continuerai autant que possible à assurer le support, les corrections de bugs et la maintenance générale.
->
-> Toutefois, pour garantir la pérennité de l’intégration et permettre son évolution, je recherche un ou plusieurs développeurs motivés pouvant m’aider à la faire avancer, tester les nouveautés et contribuer aux futures améliorations.
->
-> Si vous êtes intéressé(e) pour rejoindre le développement ou simplement donner un coup de main sur certaines fonctionnalités, n’hésitez pas à ouvrir une issue ou à me contacter. Toute contribution, même modeste, est la bienvenue.
->
-> Merci d’avance pour votre aide et votre engagement ! 💙
 
-> ### Portails compatibles : voir [PORTALS.md](PORTALS.md)
+
+> [!WARNING]
 >
-> ### N'est PAS compatible avec : https://service.eau.veolia.fr & https://espace-client.vedif.eau.veolia.fr
+> ## Fin de maintenance de cette intégration :
+>
+> N’ayant désormais plus de compte Veolia actif, je ne suis plus en mesure d’assurer le support, les corrections de bugs ni l’évolution de ce projet. **Cette intégration est donc officiellement abandonnée.**
+>
+> Je vous invite à migrer dès maintenant vers **[homeassistant_veolia](https://github.com/foXaCe/homeassistant_veolia)**, un fork de mon projet qui est activement repris et maintenu par @foxace, merci à lui.
+>
+> Merci à toutes et à tous pour votre utilisation et vos contributions au fil du temps ! 💙
+
+
+
+
 
 ---
-
-<p align="center">
-  <a href="https://www.buymeacoffee.com/jezza" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-yellow.png" alt="Buy Me A Coffee" height="80" width="320"></a>
-</p>
 
 ## Informations disponibles
 
